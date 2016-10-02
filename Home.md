@@ -17,7 +17,7 @@ Feature list:
 - smart indicator LED
 - IR remote control (Apple Silver)
 
-    Service initiating script
+###     Service initiating script
 
 Source: [init.d script](https://gist.github.com/naholyr/4275302)
 
