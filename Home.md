@@ -177,3 +177,6 @@ Change alsa settings to:
 ctrl + x and enter to save.
 
 Now, we will restart mpd. Type:
+
+     sudo service mpd restart
+
