@@ -1,6 +1,6 @@
 Welcome to the PiDSi wiki!
 
-This Wiki is in the process of being written.
+This Wiki is in the process of being written and updated.
 
 Instructions for building an integrated digital streamer using a Raspberry Pi and integrating several different features.
 
@@ -21,9 +21,21 @@ Feature list:
 
 Source: [init.d script](https://gist.github.com/naholyr/4275302)
 
-Situation 11 April 2017
+Situation 16 April 2017
 
 This Wiki assume you know how to ssh into your Raspberry Pi through Terminal (Mac) or another appropriate application.
+
+============================================================================================================================
+============================================================================================================================
+I have had many problems installing the right software for the Cirrus-Wolfson sound card. In my opinion this sound card gives very good audio results, but the software support is very much lacking.
+
+The latest official software still runs on the 3.1.18 kernel. Some people have made an effort to upgrade everything to later kernels and the latest driver is now part of Jessie 4.9. I have tried this latest driver and it works, but the kernel does not work with wiringPi and WiringPi is necessary for the functionality of this player. I have tried the driver for 4.4.16 but I could not get it to work. I have therefore reverted back to the Wheeze based driver image that is available from the Farnell web site.
+
+It is important not to upgrade Wheezy because then it will upgrade to 4.4 or newer and the driver will break. So until wiringPi is upgraded to run on Jessie 4.9, the only workable option is to use 3.1.18.
+============================================================================================================================
+============================================================================================================================
+
+#     Future Method
 
 ###     Install Raspbian Lite
 
@@ -87,6 +99,14 @@ Comment out as follows:
 
 Save and exit.
 
+# Old method, the only one that works for the moment
+
+Install the image available from the Farnell web site
+
+     sudo apt-get update
+
+Do not rund "sudo apt-get upgrade". This will break the driver!
+
 ###     Install relevant software
 
      sudo apt-get install lirc
@@ -142,7 +162,7 @@ Enter a password for Samba access twice.
 
      sudo nano /etc/mpd.conf
 
-change the line:
+Change the line:
 
      format “44100:16:2″ # optional
 
