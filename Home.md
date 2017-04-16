@@ -25,7 +25,7 @@ Situation 16 April 2017
 
 This Wiki assume you know how to ssh into your Raspberry Pi through Terminal (Mac) or another appropriate application.
 
-============================================================================================================================
+===============================================================================
 
 I have had many problems installing the right software for the Cirrus-Wolfson sound card. In my opinion this sound card gives very good audio results, but the software support is very much lacking.
 
