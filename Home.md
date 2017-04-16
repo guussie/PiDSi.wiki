@@ -25,7 +25,7 @@ Situation 16 April 2017
 
 This Wiki assume you know how to ssh into your Raspberry Pi through Terminal (Mac) or another appropriate application.
 
-===============================================================================
+=====================================================================
 
 I have had many problems installing the right software for the Cirrus-Wolfson sound card. In my opinion this sound card gives very good audio results, but the software support is very much lacking.
 
@@ -33,7 +33,7 @@ The latest official software still runs on the 3.1.18 kernel. Some people have m
 
 It is important not to upgrade Wheezy because then it will upgrade to 4.4 or newer and the driver will break. So until wiringPi is upgraded to run on Jessie 4.9, the only workable option is to use 3.1.18.
 
-============================================================================================================================
+======================================================================
 
 #     Future Method
 
