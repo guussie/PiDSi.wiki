@@ -158,7 +158,7 @@ Save and exit.
 Enter a password for Samba access twice.
 
      sudo service smbd restart
-     sudo service numbed restart
+     sudo service nmbd restart
 
      sudo nano /etc/mpd.conf
 
